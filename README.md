@@ -1,10 +1,16 @@
 # atlas-016-frequalizer
 
-Parametric EQ with spectrum analyzer
+**Contour bank** · Isolate and tune groups of parametric EQ bands.
+
+![Atlas 016 Contour bank CLAP editor with Bass, Presence, Air and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [ffAudio/Frequalizer](https://github.com/ffAudio/Frequalizer) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Parametric EQ with spectrum analyzer
 
 ## Download (Linux & macOS CLAP)
 
